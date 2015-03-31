@@ -6,6 +6,6 @@ This is an example output image with a camera calibration file:
 ![Example camera calibration visualization](https://dl.dropboxusercontent.com/u/2709615/sltk/lensplot_camera.jpg)
 
 This is an example output image with a projector calibration file:
-![Example projector calibration visualization](https://dl.dropboxusercontent.com/u/2709615/sltk/lensplot_camera.jpg)
+![Example projector calibration visualization](https://dl.dropboxusercontent.com/u/2709615/sltk/lensplot_projector.png)
 
 The odd wavy distortions in the projector image likely indicate a poor quality calibration.
