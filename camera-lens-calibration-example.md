@@ -23,7 +23,7 @@ Procedure:
 
 Notes:
 
-When running slcrunch for camera calibration, it's best to use the -st <subsample_type> and -sf <subsample_factor> options to subsample the correspondence data. Calibration can take extremely long with no subsampling. Example arguments: "-st point -sf 32" or "-st grid -sf 64". The below images show visualizations of some correspondence data using grid subsampling:
+When running slcrunch for camera calibration, it's best to use the -st <subsample_type> and -sf <subsample_factor> options to subsample the correspondence data. Calibration can take extremely long with no subsampling. Example arguments: "-st point -sf 32" or "-st grid -sf 64". The below images show visualizations (-vis option) of some correspondence data using grid subsampling:
 ![img-00](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0000_x.png)
 ![img-01](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0001_x.png)
 ![img-02](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0002_x.png)
