@@ -20,3 +20,13 @@ Procedure:
 7. Run list_creator to generate a list (chesslist.yaml) of correspondence files to be used for calibration.
 8. Run slcalibrate using the list of correspondence data (chesslist.yaml).
 9. Save calibration_XXXX.yaml to desired location.
+
+Notes:
+
+When running slcrunch for camera calibration, it's best to use the -st <subsample_type> and -sf <subsample_factor> options to subsample the correspondence data. Calibration can take extremely long with no subsampling. Example arguments: "-st point -sf 32" or "-st grid -sf 64". The below images show visualizations of some correspondence data using grid subsampling:
+
+![[slscan_0000_x]](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0000_x.png)
+![[slscan_0001_x]](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0001_x.png)
+![[slscan_0002_x]](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0002_x.png)
+![[slscan_0003_x]](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0003_x.png)
+![[slscan_0004_x]](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0004_x.png)
