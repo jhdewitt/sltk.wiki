@@ -1,8 +1,21 @@
 This document is intended as a reference on how to calibrate a camera lens using programs in sltk.
 
+Lens calibration involves displaying sequences of black and white patterns on e.g. an LCD monitor, capturing images of each displayed pattern with the camera, and processing each sequence of captured images into camera-display correspondence data. Ideally, a secondary monitor can be used to display structured light patterns so that the camera live view may be observed on the main monitor.
+
 Programs used for camera calibration:
 
 1. sldisp
 2. guppy_cap
 3. slcrunch
 4. slcalibrate
+
+Procedure:
+1. Launch sldisp, drag window to output display, and press 'f' to enable fullscreen output.
+2. Launch guppy_cap, use live camera view to focus camera on flatscreen monitor.
+3. Press the return key in guppy_cap to initiate a capture sequence.
+4. Reposition the monitor relative to the camera, ideally avoiding adjustments to focus.
+5. Repeat steps 3-4 until enough views have been captured (in practice, 4-5 with large variation in angle provide good results)
+6. Run slcrunch on each sequence file list (cap_XX/list.yaml) to get correspondence output files (slscan_XXXX.yaml).
+7. Run list_creator to generate a list (chesslist.yaml) of correspondence files to be used for calibration.
+8. Run slcalibrate using the list of correspondence data (chesslist.yaml).
+9. Save calibration_XXXX.yaml to desired location.
