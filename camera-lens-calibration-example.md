@@ -14,7 +14,7 @@ Programs used for camera calibration:
 Procedure:
 
 1. Launch sldisp, drag window to output display, and press 'f' to enable fullscreen output.
-2. Launch guppy_cap, use live camera view to focus camera on flatscreen monitor.
+2. Launch guppy_cap, use live camera view to focus camera on flatscreen monitor. Try to fill as much of the camera's field of view with the display as possible.
 3. Press the return key in guppy_cap to initiate a capture sequence.
 4. Reposition the monitor relative to the camera, ideally avoiding adjustments to focus.
 5. Repeat steps 3-4 until enough views have been captured (in practice, 4-5 with large variation in angle provide good results)
