@@ -2,6 +2,8 @@ This document is intended as a reference on how to calibrate a camera lens using
 
 Lens calibration involves displaying sequences of black and white patterns on e.g. an LCD monitor, capturing images of each displayed pattern with the camera, and processing each sequence of captured images into camera-display correspondence data. Ideally, a secondary monitor can be used to display structured light patterns so that the camera live view may be observed on the main monitor.
 
+If everything goes well, the intermediate output will be data saying "projector pixel 102,600 was seen at camera pixel 231,402" for many pairs of points, which will be passed to slcalibrate to calculate camera calibration (camera matrix, distortion,..).
+
 Programs used for camera calibration:
 
 1. sldisp
