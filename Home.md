@@ -1,6 +1,28 @@
 Welcome to the sltk wiki!
 
-This wiki is intended to serve as a reference for sltk operation and general structured light theory.
+This wiki is intended to serve as a reference for sltk operation and general DIY structured light scanning theory.
+
+# SLTK
+
+SLTK stands for Structured Light Took Kit. These are a collection of command line and GUI tools I have written with the intention of making operation of DIY structured light systems easier for myself. An effort has been made to separate the tools into logical units of work; it's possible to run the display program, the camera capture program, and the control program all on separate computers on the same network.
+
+Here's an example of a sea shell captured over 74 scans using a raspberry pi v1 camera + sony mp-cl1 projector + arduino-based turntable: [https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc](https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc)
+
+# Uses
+
+* Finding **intrinsic camera calibration**: 3x3 matrix + radial/tangential distortion coefficients
+* Finding **intrinsic projector calibration**: 3x3 matrix + radial/tangential distortion coefficients
+* Finding **extrinsic matrix** for a stereo camera + projector setup
+* Calculating **correspondence map** between camera and display pixels (screen or projector)
+* Generating **3D point clouds** from **correspondence data** and **intrinsic+extrinsic calibration data**
+* Rendering a **visualization of calibration data** with rainbow color map and isolines of distortion magnitude per pixel
+* **Displaying** timed structured light patterns via graphics adapter to display or projector
+* **Capturing** timed images of structured light patterns via camera input
+* **Automated rotation** of objects using a basic arduino stepper motor turntable
+* **Merging multiple point clouds** for generating a static background point set to allow automated cleanup
+* **Background subtraction** for cleaning up 3D point clouds by specifying a "background" point set
+* **Automated alignment** of 3D point clouds (requires background subtraction to remove static objects)
+* **Cultural Heritage Preservation**
 
 # Structured Light Basics
 
