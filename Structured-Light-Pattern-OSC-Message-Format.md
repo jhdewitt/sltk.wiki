@@ -11,11 +11,17 @@ OSC uses a string to describe the data elements contained in a message. i=int, f
 `iiiifff`
 
 `int patterntype=0`
+
 `int inverted`
+
 `int axis`
+
 `int bit : bits to shift`
+
 `float r`
+
 `float g`
+
 `float b`
 
 
@@ -24,12 +30,19 @@ OSC uses a string to describe the data elements contained in a message. i=int, f
 `iiifffff`
 
 `int patterntype=1`
+
 `int inverted`
+
 `int axis`
+
 `float freq : cycles per pixel`
+
 `float phase : radians`
+
 `float r`
+
 `float g`
+
 `float b`
 
 # Monochrome
@@ -37,8 +50,11 @@ OSC uses a string to describe the data elements contained in a message. i=int, f
 `iifff`
 
 `int patterntype=2`
-`int inverted`
-`float r`
-`float g`
-`float b`
 
+`int inverted`
+
+`float r`
+
+`float g`
+
+`float b`
