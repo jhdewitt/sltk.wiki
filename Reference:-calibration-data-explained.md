@@ -1,6 +1,6 @@
 # Motivation
 
-This page is meant to serve as a reference to one of the common ways calibration data manifests. Terms such as "camera matrix" and "distortion coefficients" can mean different things in different contexts; hopefully this reference will help keep things concrete. Please note that units can be in whatever system you like; I try to stick to meters and millimeters (m,mm) for examples. OpenCV uses a calibration model that draws from [Brown](https://scholar.google.com/scholar?q=brown+close+range+camera+calibration) and [Zhang](https://scholar.google.com/scholar?q=zhang+camera+calibration)/[Tsai](https://scholar.google.com/scholar?q=tsai+camera+calibration) work.
+This page is meant to serve as a reference to one of the common ways calibration data manifests. Terms such as "camera matrix" and "distortion coefficients" can mean different things in different contexts; hopefully this page will help keep things concrete. Please note that units can be in whatever system you like; I try to stick to meters and millimeters (m,mm) for examples. OpenCV uses a calibration model that draws from [Brown](https://scholar.google.com/scholar?q=brown+close+range+camera+calibration) and [Zhang](https://scholar.google.com/scholar?q=zhang+camera+calibration)/[Tsai](https://scholar.google.com/scholar?q=tsai+camera+calibration) work.
 
 ### `camera intrinsic matrix` (3x3 matrix)
 
