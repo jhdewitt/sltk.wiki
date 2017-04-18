@@ -20,7 +20,7 @@ This page is meant to serve as a reference to one of the common ways calibration
 
 e.g. `(3 mm) * (900 pixels/mm) = (2700 pixels)` or (~~mm~~) * (pixels/~~mm~~) = (pixels).
 
-> calibrating the `raspberry pi v2 camera` in 1080p image mode resulted in an `fx` and `fy` ≈ `2593.2`
+> calibrating the `raspberry pi v2 camera` @ 1080p gave `fx` and `fy` ≈ `2593.2`
 
 The spec sheet for the camera states a pixel size of `1.12 µm x 1.12 µm` (micrometers). So the edge length for both x and y dimensions is `1.12e-6 m` or `0.00000112 m` (meters). In our case, `sx` and `sy` are in units of `pixels per meter` but those spec sheet measurements are in units `meters per pixel` so we need to take the reciprocal of the spec sheet value to get `sx` = `sy` = `892857.1 pixels per meter`. To verify the focal length spec, we can divide `fx` by `sx` or `fy` by `sy` in the hopes of getting `F`.
 
@@ -38,7 +38,7 @@ The spec sheet states that the focal length of the lens is `3.04 mm`, so everyth
 
 The spec sheet states 1920 x 1080 pixels, so we would expect a `cx` ≈ `1920/2` = `960` and `cy` ≈ `1080/2` = `540`.
 
-> calibrating the `raspberry pi v2 camera` in 1080p mode gave `cx` ≈ `987.6` and `cy` ≈ `553.2`
+> calibrating the `raspberry pi v2 camera` @ 1080p gave `cx` ≈ `987.6` and `cy` ≈ `553.2`
 
 ## `camera distortion coefficients` (1x5 matrix)
 
