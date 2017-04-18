@@ -38,7 +38,7 @@ The spec sheet states that the focal length of the lens is `3.04 mm`, so everyth
 
 The spec sheet states 1920 x 1080 pixels, so we would expect a `cx` ≈ `1920/2` = `960` and `cy` ≈ `1080/2` = `540`.
 
-> calibrating the `raspberry pi v2 camera` in 1080p image mode resulted in an `cx` ≈ `987.6` and `cy` ≈ `553.2`
+> calibrating the `raspberry pi v2 camera` in 1080p mode gave `cx` ≈ `987.6` and `cy` ≈ `553.2`
 
 ## `camera distortion coefficients` (1x5 matrix)
 
