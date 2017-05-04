@@ -1,3 +1,5 @@
+# [SLTK Home](https://github.com/jhdewitt/sltk/wiki)
+
 ### Examples
 
 * [finding camera lens intrinsics](https://github.com/jhdewitt/sltk/wiki/Example:-finding-camera-lens-intrinsics)
