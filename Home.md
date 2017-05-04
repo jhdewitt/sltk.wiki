@@ -13,7 +13,7 @@ Here's an example of a sea shell captured over 74 scans using a raspberry pi v1 
 * Finding **intrinsic camera calibration**: 3x3 matrix + radial/tangential distortion coefficients
 * Finding **intrinsic projector calibration**: 3x3 matrix + radial/tangential distortion coefficients
 * Finding **extrinsic matrix** for a stereo camera + projector setup
-* Calculating **correspondence map** between camera and display pixels (screen or projector)
+* Calculating **dense correspondence map** between camera and display pixels (screen or projector)
 * Generating **3D point clouds** from **correspondence data** and **intrinsic+extrinsic calibration data**
 * Rendering a **visualization of calibration data** with rainbow color map and isolines of distortion magnitude per pixel
 * **Displaying** timed structured light patterns via graphics adapter to display or projector
