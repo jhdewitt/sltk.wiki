@@ -4,7 +4,7 @@ This wiki is intended to serve as a reference for sltk operation and general DIY
 
 # SLTK
 
-SLTK stands for Structured Light Took Kit. These are a collection of command line and GUI tools I have written with the intention of making operation of DIY structured light systems easier for myself. An effort has been made to separate the tools into logical units of work; it's possible to run the display program, the camera capture program, and the control program all on separate computers on the same network. SLTK has build dependencies, including OpenCV and PCL.
+SLTK stands for Structured Light Tool Kit. These are a collection of command line and GUI tools I have written with the intention of making operation of DIY structured light systems easier for myself. An effort has been made to separate the tools into logical units of work; it's possible to run the display program, the camera capture program, and the control program all on separate computers on the same network. SLTK has build dependencies, including OpenCV and PCL.
 
 Here's an example of a sea shell captured over 74 scans using a raspberry pi v1 camera + sony mp-cl1 projector + arduino-based turntable: [https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc](https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc)
 
