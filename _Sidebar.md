@@ -1,5 +1,8 @@
 # [SLTK Home](https://github.com/jhdewitt/sltk/wiki)
 
+### Setup
+* [Hardware Setup Guide](https://github.com/jhdewitt/sltk/wiki/Hardware-Setup-Guide)
+
 ### Examples
 * [visualizing calibration data with plotlens](https://github.com/jhdewitt/sltk/wiki/Example:-visualizing-calibration-data-with-plotlens)
 * [finding camera lens intrinsics](https://github.com/jhdewitt/sltk/wiki/Example:-finding-camera-lens-intrinsics)
