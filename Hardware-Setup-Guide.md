@@ -45,7 +45,17 @@ Place camera and projector side by side such that they will point at the same ob
 
 # Calibration object
 
-The lenses in whatever camera/projector combination you use will likely have imperfections. To mitigate this, it's necessary to take some pictures of a known object in order to characterize what the optics are doing. OpenCV calls for bog-standard flat chessboard patterns; printing this pattern on paper and mounting it on a rigid flat surface will suffice.
+All practical lenses have some amount of `distortion`. To mitigate this source of `error`, it's necessary to take some `pictures` of a `known object` and determine lists of `correspondences` between `reference object points` (3D) and `camera image points` (2D). See `slcrunch` for generating correspondence data from image sets.
+
+There are two (2) options for `calibration objects`: `printed flat chess pattern` or `flatscreen display`
+
+OpenCV traditionally uses bog-standard chessboard patterns for characterizing lens distortion. This pattern is adopted because it provides a grid distribution of sample points to compare the lens coordinates with real world coordinates. With knowledge of edge length `scale` on the printed reference object, it's easy to translate what is seen in the image into metric units. Width and height of chess patterns should be different.
+
+Each image will yield ~10-100 sample points (4x3 -> 10*9 inner corners). It's strongly suggested to capture at least 5 images of chess patterns with a camera, all from different angles. Coverage of the entire camera sensor with chess corners is important for many lenses due to distortion being greatest at the edges.
+
+The other option for measuring correspondence data is pointing the camera at a flat LCD screen. Many LCD panels available have `1920*1080 pixel` resolution or better. This gives the possibility of sampling hundreds of thousands to millions of points per view angle. This method is strongly suggested because it collects data from any visible screen pixels. Conversely, chessboard patterns cannot be recognized unless the entire pattern is visible.
+
+<img>
 
 # Software setup
 
