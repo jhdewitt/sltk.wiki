@@ -1,0 +1,42 @@
+### Raspberry Pi software setup
+
+# WIP
+
+This project has dependencies. Let's install them all!
+
+1. `sudo apt-get install git g++ pkg-config cmake libjpeg8-dev libusb-dev libsdl2-dev liblo-dev freeglut3-dev`
+
+2. `sudo apt-get install libopencv-dev python-opencv`
+
+3. `sudo apt-get install libpcl-dev`
+
+For mjpg-streamer:
+
+4. `cd ~`
+
+5. `git clone https://github.com/jacksonliam/mjpg-streamer.git`
+
+6. `cd mjpg-streamer-experimental`
+
+7. `make`
+
+8. `sudo make install`
+
+9. `cd ~`
+
+Now for SLTK:
+
+10. `cd ~`
+
+11. `git clone https://github.com/jhdewitt/sltk.git`
+
+12. `cd sltk`
+
+13. `make`
+
+
+Assuming all the above commands run without error, ~/sltk/bin/ should now contain the binaries for all SLTK programs.
+
+To compile only one tool at a time, e.g. `slcrunch` or `slcalibrate`:
+* `make slcrunch`
+* `make slcalibrate`
