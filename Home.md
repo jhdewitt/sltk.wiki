@@ -2,7 +2,7 @@
 
 Stands for **S**tructured **L**ight **T**ool **K**it. These are a collection of command line and GUI tools I have written with the intention of making operation of DIY structured light systems easier for myself. An effort has been made to divide the tools into logical units of work; it's possible to run the display program, the camera capture program, and the control program all on separate computers on the same network (or on just one).
 
-Here's an example of a sea shell captured over 74 scans using a raspberry pi v1 camera + sony mp-cl1 projector + arduino-based turntable: [https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc](https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc)
+Here's an example of a ~7" tall sea shell captured over 74 scans using a raspberry pi v1 camera + sony mp-cl1 projector + arduino-based turntable: [https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc](https://sketchfab.com/models/5def256988594fae93ceb69b59fabbcc)
 
 # Uses
 
