@@ -1,5 +1,5 @@
-- Run `sldisp` on the computer connected to the projector
-- Run `mjpg-streamer` on the computer connected to the camera
+- Run `sldisp` on the computer connected to the `projector`
+- Run `mjpg-streamer` on the computer connected to the `camera`
 - Run `slcapture.py` on the computer that will store the generated image batch directories
 - Run `slcontrol` on the computer that you want to control the entire capture process from
 - Press START_CAPTURE after optionally entering a scan sequence name, and configuring how many rotations/degrees per rotation (obviously this won't work for now because turntable communication is unstandardized)
