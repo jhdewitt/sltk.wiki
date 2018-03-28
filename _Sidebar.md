@@ -4,7 +4,10 @@
 * [Software Setup Guide](https://github.com/jhdewitt/sltk/wiki/Compilation-Guide)
 * [Hardware Setup Guide](https://github.com/jhdewitt/sltk/wiki/Hardware-Setup-Guide)
 
-### Examples
+### Data Collection
+* [Data Capture How-to](https://github.com/jhdewitt/sltk/wiki/Data-Capture-How-to)
+
+### Processing Examples
 * [visualizing calibration data with plotlens](https://github.com/jhdewitt/sltk/wiki/Example:-visualizing-calibration-data-with-plotlens)
 * [finding camera lens intrinsics](https://github.com/jhdewitt/sltk/wiki/Example:-finding-camera-lens-intrinsics)
 * [finding projector lens intrinsics](https://github.com/jhdewitt/sltk/wiki/Example:-finding-projector-lens-intrinsics)
