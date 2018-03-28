@@ -5,6 +5,6 @@
 - Press START_CAPTURE after optionally entering a scan sequence name, and configuring how many rotations/degrees per rotation (obviously this won't work for now because turntable communication is unstandardized)
 
 
-Directories will be automatically created per structured light pattern sequence ("scan") and will be populated with jpg images and a `list.yaml` file with a list of the images captured in the sequence.
+Directories will be automatically created per structured light pattern sequence ("scan") and will be populated with jpg images and a `list.yaml` file with a list of the images captured in the sequence. `slcontrol` (user GUI) tells `slcapture.py`(capture daemon) to start talking to `sldisp` (projector daemon) and `mjpg-streamer` (camera daemon)
 
 See [sampledata/scan_0020](https://github.com/jhdewitt/sltk/tree/master/sampledata/scan_0020) for a concrete example of what a normal output directory for a single scan looks like.
