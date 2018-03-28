@@ -8,7 +8,7 @@ Here's an example of a ~7" tall sea shell captured over 74 scans using a raspber
 
 * Finding **intrinsic camera calibration**: 3x3 matrix + radial/tangential distortion coefficients
 * Finding **intrinsic projector calibration**: 3x3 matrix + radial/tangential distortion coefficients
-* Finding **extrinsic matrix** for a stereo camera + projector setup
+* Finding **extrinsic matrix** for a stereo camera + projector setup (3x3 rotation matrix + 3x1 translation vector)
 * Calculating **dense correspondence map** between camera and display pixels (screen or projector)
 * Generating **3D point clouds** from **correspondence data** and **intrinsic+extrinsic calibration data**
 * Rendering a **visualization of calibration data** with rainbow color map and isolines of distortion magnitude per pixel
