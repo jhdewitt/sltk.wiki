@@ -26,12 +26,12 @@ Procedure:
 Notes:
 
 When running slcrunch for camera calibration, it's best to use the -st <subsample_type> and -sf <subsample_factor> options to subsample the correspondence data. Calibration can take extremely long with no subsampling. Example arguments: "-st point -sf 32" or "-st grid -sf 64". The below images show visualizations (-vis option) of some correspondence data using grid subsampling:
-![img-00](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0000_x.png)
-![img-01](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0001_x.png)
-![img-02](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0002_x.png)
-![img-03](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0003_x.png)
-![img-04](https://dl.dropboxusercontent.com/u/2709615/sltk/slscan_0004_x.png)
+![img-00](https://github.com/jhdewitt/sltk/raw/master/img/slscan_0000_x.png)
+![img-01](https://github.com/jhdewitt/sltk/raw/master/img/slscan_0001_x.png)
+![img-02](https://github.com/jhdewitt/sltk/raw/master/img/slscan_0002_x.png)
+![img-03](https://github.com/jhdewitt/sltk/raw/master/img/slscan_0003_x.png)
+![img-04](https://github.com/jhdewitt/sltk/raw/master/img/slscan_0004_x.png)
 
 Below are examples of captured images of the highest frequency x and y (respectively) patterns shown on a monitor. Note that at full zoom, each monitor pixel is observed by multiple camera pixels.
-![img-sl-00](https://dl.dropboxusercontent.com/u/2709615/sltk/img_0020.jpg)
-![img-sl-01](https://dl.dropboxusercontent.com/u/2709615/sltk/img_0042.jpg)
+![img-sl-00](https://github.com/jhdewitt/sltk/raw/master/img/img_0020.jpg)
+![img-sl-01](https://github.com/jhdewitt/sltk/raw/master/img/img_0042.jpg)
