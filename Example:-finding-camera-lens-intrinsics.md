@@ -1,27 +1,50 @@
 This document is intended as a reference on how to calibrate a camera lens using programs in sltk.
 
-Lens calibration involves displaying sequences of black and white patterns on e.g. an LCD monitor, capturing images of each displayed pattern with the camera, and processing each sequence of captured images into camera-display correspondence data. Ideally, a secondary monitor can be used to display structured light patterns so that the camera live view may be observed on the main monitor.
+In this example, the desired data is the following intrinsic calibration parameters:
 
-If everything goes well, the intermediate output will be data saying "monitor pixel (102,600) was seen at camera pixel (231,402)" for many pairs of points, which will be passed to slcalibrate to calculate camera calibration (camera matrix, distortion,..). The monitor is the calibration object, and the pixel pitch is the distance from feature to feature.
+* 3x3 camera matrix
+* 5x1 camera radial/tangential distortion coefficients
+* 2x1 camera pixel resolution
+
+Lens calibration with structured light involves displaying sequences of black and white patterns on e.g. a flat screen LCD monitor, capturing an image of each displayed pattern with the camera, and processing each sequence of captured images into camera-display correspondence data. Ideally, a secondary monitor can be used to display structured light patterns so that the camera live view may be observed on the main monitor.
+
+If everything goes well, the intermediate output will be data saying `monitor pixel (102,600) was seen at camera pixel (231,402)` for many pairs of points, which will be passed to slcalibrate to calculate camera calibration (camera matrix, distortion,..). The **flat** screen monitor is the calibration object, instead of a printed chessboard pattern. If we know the pixel pitch of the display (the physical length of a single pixel edge), we can translate between 2D pixel addresses and 3D real world coordinates. For example, given:
+
+* scale value: `s` = `0.2652 millimeters/pixel` = `0.0002652 meters/pixel`
+
+* 2D pixel address: `(x,y)` = `(20 pixels, 74 pixels)`
+
+Let's calculate the real world coordinate of this pixel in relation to the 0px,0px corner (generally top left).
+
+`x*s` = `20 pixels * 0.0002652 meters/pixel` = `0.005304 meters`
+
+`y*s` = `74 pixels * 0.0002652 meters/pixel` = `0.019625 meters`
+
+So, real world X = `0.005304 meters` = `5.3 millimeters` and real world Y = `0.019625 meters` = `19.6 millimeters`
+The pixel is located at real world coordinates `(X,Y,Z)` = **(5.3mm, 19.6mm, 0mm)**. The last number `Z` is always zero because the display is flat. Basically all LCD panels are machined to be extremely flat so this condition is relatively easy to satisfy.
+
 
 Programs used for camera calibration:
 
 1. sldisp
-2. guppy_cap
-3. slcrunch
-4. slcalibrate
+2. mjpg-streamer
+3. slcapture.py
+4. slcontrol
+5. slcrunch
+6. slcalibrate
 
 Procedure:
 
-1. Launch sldisp, drag window to output display, and press 'f' to enable fullscreen output.
-2. Launch guppy_cap, use live camera view to focus camera on flatscreen monitor. Try to fill as much of the camera's field of view with the display as possible.
-3. Press the return key in guppy_cap to initiate a capture sequence.
-4. Reposition the monitor relative to the camera, ideally avoiding adjustments to focus.
-5. Repeat steps 3-4 until enough views have been captured (in practice, 4-5 with large variation in angle provide good results)
-6. Run slcrunch on each sequence file list (cap_XX/list.yaml) to get correspondence output files (slscan_XXXX.yaml).
-7. Run list_creator to generate a list (chesslist.yaml) of correspondence files to be used for calibration.
-8. Run slcalibrate using the list of correspondence data (chesslist.yaml).
-9. Save calibration_XXXX.yaml to desired location.
+1. Launch `sldisp`, drag window to output display, and press 'f' to enable fullscreen output.
+2. Launch `mjpg-streamer`, use live camera view in browser to focus camera on flatscreen monitor output of `sldisp`. Try to fill as much of the camera's field of view with the display as possible.
+3. Run `slcapture.py` and verify image frames are coming in.
+4. Run `slcontrol` GUI and press return to begin a single scan (~40 patterns/images) or click START_CAPTURE
+5. Reposition the monitor relative to the camera, ideally avoiding adjustments to focus.
+6. Repeat steps 3-4 until enough views have been captured (in practice, 4-5 with large variation in angle provide good results)
+7. Run slcrunch on each sequence file list (cap_XX/list.yaml) to get correspondence output files (slscan_XXXX.yaml).
+8. Run list_creator to generate a list (chesslist.yaml) of correspondence files to be used for calibration.
+9. Run slcalibrate using the list of correspondence data (chesslist.yaml).
+10. Save calibration_XXXX.yaml to desired location.
 
 Notes:
 
