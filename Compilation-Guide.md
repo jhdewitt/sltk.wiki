@@ -40,7 +40,7 @@ Control of `slcapture.py` is done through a GUI that sends OSC packets to reques
 
 Copy slcontrol to Processing programs folder, or open it in place and Processing should ask you to move it.
 
-![slcontrol example gui](https://raw.githubusercontent.com/jhdewitt/sltk/master/img/slcontrol_gui.png)
+![slcontrol example gui](https://raw.githubusercontent.com/jhdewitt/sltk/master/img/slcontrol_gui_simple.png)
 
 Assuming all the above commands run without error, ~/sltk/bin/ should now contain the binaries for all SLTK programs.
 
