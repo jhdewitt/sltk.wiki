@@ -4,6 +4,8 @@
 - Run `slcontrol` on the computer that you want to control the entire capture process from
 - Press START_CAPTURE after optionally entering a scan sequence name, and configuring how many rotations/degrees per rotation (obviously this won't work for now because turntable communication is unstandardized)
 
+`note: all four programs above can be run on separate computers, or all on the same one. unfortunately for now endpoint ip address configuration is hardcoded and must be changed in code`
+
 ![slcontrol gui](https://raw.githubusercontent.com/jhdewitt/sltk/master/img/slcontrol_gui_simple.png)
 
 Directories will be automatically created per structured light pattern sequence ("scan") and will be populated with jpg images and a `list.yaml` file with a list of the images captured in the sequence. `slcontrol` (user GUI) tells `slcapture.py`(capture daemon) to start talking to `sldisp` (projector daemon) and `mjpg-streamer` (camera daemon)
