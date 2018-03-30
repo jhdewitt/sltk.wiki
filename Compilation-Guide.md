@@ -24,6 +24,14 @@ For mjpg-streamer:
 
 9. `cd ~`
 
+Next up, python dependency for `slcapture.py`:
+
+10. `git clone https://github.com/ptone/pyosc`
+
+11. `cd pyosc`
+
+11. `sudo ./setup.py install`
+
 Now for SLTK:
 
 10. `cd ~`
