@@ -12,9 +12,8 @@
 * [finding camera lens intrinsics](https://github.com/jhdewitt/sltk/wiki/Example:-finding-camera-lens-intrinsics)
 * [finding projector lens intrinsics](https://github.com/jhdewitt/sltk/wiki/Example:-finding-projector-lens-intrinsics)
 
-
-
 ### Reference
 * [Calibration Data Explained](https://github.com/jhdewitt/sltk/wiki/Reference:-calibration-data-explained)
 * [Structured Light Pattern OSC Message Format](https://github.com/jhdewitt/sltk/wiki/Reference:-Structured-Light-Pattern-OSC-Message-Format)
 * [Pattern Sequences](https://github.com/jhdewitt/sltk/wiki/Reference:-Pattern-Sequences)
+* [Networking Notes](https://github.com/jhdewitt/sltk/wiki/Networking-Notes)
