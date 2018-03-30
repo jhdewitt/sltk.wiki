@@ -30,17 +30,19 @@ Next up, python dependency for `slcapture.py`:
 
 11. `cd pyosc`
 
-11. `sudo ./setup.py install`
+12. `sudo ./setup.py install`
 
 Now for SLTK:
 
-10. `cd ~`
+13. `cd ~`
 
-11. `git clone https://github.com/jhdewitt/sltk.git`
+14. `git clone https://github.com/jhdewitt/sltk.git`
 
-12. `cd sltk`
+15. `cd sltk`
 
-13. `make`
+14. `make`
+
+### with this, the project should be compiled and ready for running
 
 # Control GUI
 
