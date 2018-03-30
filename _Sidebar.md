@@ -1,7 +1,7 @@
 # [SLTK Home](https://github.com/jhdewitt/sltk/wiki)
 
 ### Setup
-* [Software Setup Guide](https://github.com/jhdewitt/sltk/wiki/Compilation-Guide)
+* [Software Setup Guide](https://github.com/jhdewitt/sltk/wiki/Software-Setup-Guide)
 * [Hardware Setup Guide](https://github.com/jhdewitt/sltk/wiki/Hardware-Setup-Guide)
 
 ### Data Collection
