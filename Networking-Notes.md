@@ -2,6 +2,11 @@ There are five programs that communicate over the network to make data collectio
 
 ![sltk network topography](https://raw.githubusercontent.com/jhdewitt/sltk/master/img/sltk_network_topo.png)
 
+## Editing Network Configuration
+There are two places to change network addresses/ports:
+* `ports.h`
+* `slcapture.py` (top of file)
+
 ## Ports
 
 1. `slcapture.py` (main program)
