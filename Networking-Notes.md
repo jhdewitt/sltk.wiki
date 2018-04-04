@@ -3,9 +3,16 @@ There are five programs that communicate over the network to make data collectio
 ![sltk network topography](https://raw.githubusercontent.com/jhdewitt/sltk/master/img/sltk_network_topo.png)
 
 ## Editing Network Configuration
-There are two places to change network addresses/ports:
+There are three places to change network addresses/ports:
 * `ports.h`
+  * `SERVER_CONTROL_ADDRESS` : computer running slcapture.py
 * `slcapture.py` (top of file)
+  * `cam_server_addr` : computer running mjpg-streamer
+  * `display_server_addr` : computer running sldisp
+  * `GUI_server_addr` : computer running slcontrol.pde
+* `slcontrol.pde` (top of file)
+  * `remoteControl` : computer running slcapture.py
+  * `remoteDisplay` : computer running sldisp
 
 ## Ports
 
