@@ -1,28 +1,37 @@
-This document is intended as a reference on how to calibrate a camera lens using programs in sltk.
+This document is intended as a reference on how to calibrate a camera lens using `sltk`.
 
-In this example, the desired data is the following intrinsic calibration parameters:
+In this example, the **desired data is the following intrinsic calibration parameters**:
 
 * 3x3 camera matrix
 * 5x1 camera radial/tangential distortion coefficients
 * 2x1 camera pixel resolution
 
-Lens calibration with structured light involves displaying sequences of black and white patterns on e.g. a flat screen LCD monitor, capturing an image of each displayed pattern with the camera, and processing each sequence of captured images into camera-display correspondence data. Ideally, a secondary monitor can be used to display structured light patterns so that the camera live view may be observed on the main monitor.
+### Crash course on camera lens calibration
 
-If everything goes well, the intermediate output will be data saying `monitor pixel (102,600) was seen at camera pixel (231,402)` for many pairs of points, which will be passed to slcalibrate to calculate camera calibration (camera matrix, distortion,..). The **flat** screen monitor is the calibration object, instead of a printed chessboard pattern. If we know the pixel pitch of the display (the physical length of a single pixel edge), we can translate between 2D pixel addresses and 3D real world coordinates. For example, given:
+A sequence of black and white patterns are shown on a flat screen (e.g. LCD) and individually captured by a camera. These images are what's needed to calibrate a lens with structured light. `slcrunch` takes these images and calculates a list of pixels in the camera and screen that correspond to each other.
+
+If everything goes well, the intermediate output will be data saying `monitor pixel (102,600) was seen at camera pixel (231,402)` for many many pairs of points, which will be passed to `slcalibrate` to calculate camera calibration (camera matrix, distortion,..). The **flat** screen monitor is the calibration object, instead of a printed chessboard pattern. If we know the pixel pitch of the display (the physical length of a single pixel edge), we can translate between 2D pixel addresses and 3D real world coordinates. For example, given:
 
 * scale value: `s` = `0.2652 millimeters/pixel` = `0.0002652 meters/pixel`
 
-* 2D pixel address: `(x,y)` = `(20 pixels, 74 pixels)`
+* 2D display pixel: `(Xd,Yd)` = `(20 pixels, 74 pixels)`
+
+* 2D camera pixel: `(Xc,Yc)` = `(200 pixels, 300 pixels)`
 
 Let's calculate the real world coordinate of this pixel in relation to the 0px,0px corner (generally top left).
 
-`x*s` = `20 pixels * 0.0002652 meters/pixel` = `0.005304 meters`
+`Xd*s` = `20 pixels * 0.0002652 meters/pixel` = `0.005304 meters`
 
-`y*s` = `74 pixels * 0.0002652 meters/pixel` = `0.019625 meters`
+`Yd*s` = `74 pixels * 0.0002652 meters/pixel` = `0.019625 meters`
 
 So, real world X = `0.005304 meters` = `5.3 millimeters` and real world Y = `0.019625 meters` = `19.6 millimeters`
 The pixel is located at real world coordinates `(X,Y,Z)` = **(5.3mm, 19.6mm, 0mm)**. The last number `Z` is always zero because the display is flat. Basically all LCD panels are machined to be extremely flat so this condition is relatively easy to satisfy.
 
+So the core data for camera calibration is a huge list of pairs like this:
+
+* camera **(200px, 300px)** saw the point in space : **(5.3mm, 19.6mm, 0mm)**
+
+# Procedure
 
 Programs used for camera calibration:
 
