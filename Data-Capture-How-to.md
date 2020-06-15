@@ -1,3 +1,4 @@
+Capture has been split into four areas: **Displaying**, **Imaging**, **Recording**, **Control**
 - Run `sldisp` on the computer connected to the `projector`
 - Run `mjpg-streamer` on the computer connected to the `camera`
 - Run `slcapture.py` on the computer that will store the generated image batch directories
